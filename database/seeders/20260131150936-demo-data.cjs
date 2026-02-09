@@ -9,9 +9,10 @@ module.exports = {
       [
         {
           nama: "Administrator",
-          email: "admin@admin.com",
+          email: "admin@example.com",
           password:
             "$2b$10$ZXdhAfdlP2O8lG/SDOZ2AeXHHxjl9fg4qI8Kal5BfSGXuZpCeWrxy",
+            // admin556677
           role: "admin",
           created_at: new Date(),
           updated_at: new Date(),
@@ -21,15 +22,17 @@ module.exports = {
           email: "coordinator@example.com",
           password:
             "$2b$10$IONOzI/KKghKyCIZyUnMs.pLz3j0S0StOWf1OVH/vj/.gF21gSWV.",
+            // cordinator88566
           role: "coordinator",
           created_at: new Date(),
           updated_at: new Date(),
         },
         {
-          nama: "User Test",
-          email: "user@example.com",
+          nama: "KugaHaruyoshi",
+          email: "kuga@example.com",
           password:
             "$2b$10$uT4BDEyRzUCeFK2DHxj0HeecmTyEA4llp129YU1PhYaEzVYZvT5Pe",
+            // kuga153284
           role: "user",
           created_at: new Date(),
           updated_at: new Date(),
